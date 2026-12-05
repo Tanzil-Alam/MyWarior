@@ -4,3 +4,9 @@
 
 [node name="ColorRect" parent="." index="0" unique_id=490495572]
 color = Color(0.89411765, 0.15686275, 0, 1)
+
+[node name="Button" parent="." index="1" unique_id=81255781]
+offset_left = 404.0
+offset_top = 266.0
+offset_right = 686.0
+offset_bottom = 345.0
