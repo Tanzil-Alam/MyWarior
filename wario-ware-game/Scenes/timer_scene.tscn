@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cx1mhjrcb8jvw"]
+
+[ext_resource type="PackedScene" uid="uid://b0ik7e6veito1" path="res://Scenes/themed_timer.tscn" id="1_3lwqg"]
+
+[node name="TimerScene" unique_id=1697603393 instance=ExtResource("1_3lwqg")]
