@@ -1,5 +1,3 @@
 [gd_scene format=3 uid="uid://1klc88s7mxil"]
 
-[ext_resource type="PackedScene" uid="uid://1klc88s7mxil" path="res://Scenes/minigame_1.tscn" id="1_enoba"]
-
-[node name="minigame_1" unique_id=768206361 instance=ExtResource("1_enoba")]
+[node name="minigame_1" unique_id=768206361]
