@@ -1,3 +1,8 @@
 [gd_scene format=3 uid="uid://c5m103cffgewc"]
 
-[node name="done_screen" unique_id=996101085]
+[ext_resource type="PackedScene" uid="uid://c5m103cffgewc" path="res://Scenes/done_screen.tscn" id="1_en6tx"]
+
+[node name="done_screen" unique_id=996101085 instance=ExtResource("1_en6tx")]
+
+[node name="ColorRect" parent="." index="0" unique_id=673247766]
+color = Color(0.8023337, 0.8904132, 0.93024534, 1)
