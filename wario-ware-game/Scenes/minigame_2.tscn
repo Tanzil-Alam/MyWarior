@@ -1,8 +1,6 @@
 [gd_scene format=3 uid="uid://drjnwodke0q5r"]
 
-[ext_resource type="PackedScene" uid="uid://drjnwodke0q5r" path="res://Scenes/minigame_2.tscn" id="1_psbsm"]
-
-[node name="Minigame_2" unique_id=738067927 instance=ExtResource("1_psbsm")]
+[node name="Minigame_2" unique_id=738067927]
 
 [node name="Button_1" parent="." index="1" unique_id=1460283223]
 offset_left = 89.99999
