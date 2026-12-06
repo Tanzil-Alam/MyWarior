@@ -16,9 +16,9 @@ I got problem while writing Gd code, That was so hard. But I did it.
 This game has 2 minigames. Have real player control support. Has a timer. Etc.
 
 # Demo
-
-Here is the demo : https://siyam000111.itch.io/mywarior
-
+# ( CLICK HERE AND RUN THE GAME )
+Here is the demo : https://siyam000111.itch.io/mywarior ( CLICK ON IT AND RUN )
+# ( CLICK IN THE UPPER LINK! )
 # Here is some images
 ​
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/92b421f8-731d-4d83-b7d0-296f0013f24b" />
