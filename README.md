@@ -14,7 +14,8 @@ I got problem while writing Gd code, That was so hard. But I did it.
 
 # Features
 This game has 2 minigames. Have real player control support. Has a timer. Etc.
-
+# Want To update it? Here is the setup guide
+for making the game updated, Download the Zip from github. Extract it all, and then go to Godot. Click on Import and choose your extracted path. Add all scenes and, thats it. Update it whatever you want. Wanna add more game? Add more scenes. Wanna add colourful images? Do it. Its totally free............
 # Demo
 # ( CLICK HERE AND RUN THE GAME )
 Here is the demo : https://siyam000111.itch.io/mywarior ( CLICK ON IT AND RUN )
