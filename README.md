@@ -21,4 +21,6 @@ Here is the demo : https://siyam000111.itch.io/mywarior
 
 # Here is some images
 ​
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/92b421f8-731d-4d83-b7d0-296f0013f24b" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/59cbdff7-4195-4aac-b5b1-39743322a443" />
 
