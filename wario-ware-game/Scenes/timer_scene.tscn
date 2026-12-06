@@ -3,3 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://b0ik7e6veito1" path="res://Scenes/themed_timer.tscn" id="1_3lwqg"]
 
 [node name="TimerScene" unique_id=1697603393 instance=ExtResource("1_3lwqg")]
+
+[node name="timer" parent="." index="0" unique_id=1157663235]
+offset_left = 540.0
+offset_right = 655.0
